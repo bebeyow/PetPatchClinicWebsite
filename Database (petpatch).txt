@@ -1,0 +1,18 @@
+Database:
+
+petpatch_clinic
+
+tables:
+admin_login( id, user, pass )
+
+reservations( id, fname, lname, email, phone, pet_group, pet_type, pet_name, pet_breed, service, appointment_date, requests, time, team_member_id)
+
+services( id, name, description, fee, status, duration, requirements )
+
+team_assignments( id, reservation_id, team_member, assignment_date, status )
+
+team_members( id, first_name, last_name, image, position, specialization, bio, email, phone, join_date, created_at, updated_at )
+
+team_unavailability( id, team_member_id, unavailable_date, reason, created_at )
+
+user( user_id, username, email, password )
