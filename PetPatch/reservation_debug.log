@@ -1,0 +1,1272 @@
+--- New Submission: 2025-05-22 09:39:45 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => Zenaida
+    [lname] => Martinez
+    [email] => a.ledesma@gmail.com.ph
+    [phone] => 0967-730-6725
+    [pet_group] => Reptiles
+    [pet_type] => Python
+    [pet_name] => Coco
+    [pet_breed] => Husky
+    [service] => Dental Cleaning
+    [appointment_date] => 2025-05-22
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => nigga
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: Zenaida
+lname: Martinez
+email: a.ledesma@gmail.com.ph
+phone: 0967-730-6725
+pet_group: Reptiles
+pet_type: Python
+pet_name: Coco
+pet_breed: Husky
+service: Dental Cleaning
+date: 2025-05-22
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: dental
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-22 09:00:00
+Like specialization: %dental%
+Found team member with ID: 7
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-22
+Date is available
+Setting reservation status to: Pending
+--- New Submission: 2025-05-22 09:39:47 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => Zenaida
+    [lname] => Martinez
+    [email] => a.ledesma@gmail.com.ph
+    [phone] => 0967-730-6725
+    [pet_group] => Reptiles
+    [pet_type] => Python
+    [pet_name] => Coco
+    [pet_breed] => Husky
+    [service] => Dental Cleaning
+    [appointment_date] => 2025-05-22
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => nigga
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: Zenaida
+lname: Martinez
+email: a.ledesma@gmail.com.ph
+phone: 0967-730-6725
+pet_group: Reptiles
+pet_type: Python
+pet_name: Coco
+pet_breed: Husky
+service: Dental Cleaning
+date: 2025-05-22
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: dental
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-22 09:00:00
+Like specialization: %dental%
+Found team member with ID: 7
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-22
+Date is available
+Setting reservation status to: Pending
+--- New Submission: 2025-05-22 09:39:49 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => Zenaida
+    [lname] => Martinez
+    [email] => a.ledesma@gmail.com.ph
+    [phone] => 0967-730-6725
+    [pet_group] => Reptiles
+    [pet_type] => Python
+    [pet_name] => Coco
+    [pet_breed] => Husky
+    [service] => Dental Cleaning
+    [appointment_date] => 2025-05-22
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => nigga
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: Zenaida
+lname: Martinez
+email: a.ledesma@gmail.com.ph
+phone: 0967-730-6725
+pet_group: Reptiles
+pet_type: Python
+pet_name: Coco
+pet_breed: Husky
+service: Dental Cleaning
+date: 2025-05-22
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: dental
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-22 09:00:00
+Like specialization: %dental%
+Found team member with ID: 7
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-22
+Date is available
+Setting reservation status to: Pending
+--- New Submission: 2025-05-22 09:47:22 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => jay
+    [lname] => jay
+    [email] => jay@gmail.com
+    [phone] => 0912-345-6788
+    [pet_group] => Reptiles
+    [pet_type] => Chameleon
+    [pet_name] => nigga
+    [pet_breed] => black ninja
+    [service] => Deworming
+    [appointment_date] => 2025-05-23
+    [appointment_time] => afternoon
+    [specific_time] => 
+    [requests] => nigga
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: jay
+lname: jay
+email: jay@gmail.com
+phone: 0912-345-6788
+pet_group: Reptiles
+pet_type: Chameleon
+pet_name: nigga
+pet_breed: black ninja
+service: Deworming
+date: 2025-05-23
+Time option: afternoon
+Setting afternoon time: 13:00:00
+Final time value: 13:00:00
+Looking for team member with specialization: general
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-23 13:00:00
+Like specialization: %general%
+Found team member with ID: 8
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-23
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 25
+Creating team assignment for team member ID: 8
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-23 13:00:00, Reservation ID: 25
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":25,"team_assigned":true}
+--- End of request ---
+
+--- New Submission: 2025-05-22 09:49:03 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => jay
+    [lname] => jay
+    [email] => jay@gmail.com
+    [phone] => 0912-345-6777
+    [pet_group] => Birds
+    [pet_type] => Parrot
+    [pet_name] => nigga
+    [pet_breed] => black ninja
+    [service] => Dental Cleaning
+    [appointment_date] => 2025-05-22
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => lemme nigga
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: jay
+lname: jay
+email: jay@gmail.com
+phone: 0912-345-6777
+pet_group: Birds
+pet_type: Parrot
+pet_name: nigga
+pet_breed: black ninja
+service: Dental Cleaning
+date: 2025-05-22
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: dental
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-22 09:00:00
+Like specialization: %dental%
+Found team member with ID: 7
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-22
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 26
+Creating team assignment for team member ID: 7
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-22 09:00:00, Reservation ID: 26
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":26,"team_assigned":true}
+--- End of request ---
+
+--- New Submission: 2025-05-22 10:09:55 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => asd
+    [lname] => asd
+    [email] => jay@gmail.com
+    [phone] => 0912-345-6788
+    [pet_group] => Reptiles
+    [pet_type] => Cobra
+    [pet_name] => nigga
+    [pet_breed] => black ninja
+    [service] => Dental Cleaning
+    [appointment_date] => 2025-05-22
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => 
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: asd
+lname: asd
+email: jay@gmail.com
+phone: 0912-345-6788
+pet_group: Reptiles
+pet_type: Cobra
+pet_name: nigga
+pet_breed: black ninja
+service: Dental Cleaning
+date: 2025-05-22
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: dental
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-22 09:00:00
+Date for unavailability check: 2025-05-22
+Like specialization: %dental%
+Found available team member with ID: 10
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-22
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 47
+Creating team assignment for team member ID: 10
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-22 09:00:00, Reservation ID: 47
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":47,"team_assigned":true}
+--- End of request ---
+
+--- New Submission: 2025-05-22 10:11:22 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => das
+    [lname] => das
+    [email] => jay@gmail.com
+    [phone] => 0912-345-6788
+    [pet_group] => Reptiles
+    [pet_type] => Python
+    [pet_name] => nigga
+    [pet_breed] => black ninja
+    [service] => Dental Cleaning
+    [appointment_date] => 2025-05-22
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => 
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: das
+lname: das
+email: jay@gmail.com
+phone: 0912-345-6788
+pet_group: Reptiles
+pet_type: Python
+pet_name: nigga
+pet_breed: black ninja
+service: Dental Cleaning
+date: 2025-05-22
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: dental
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-22 09:00:00
+Date for unavailability check: 2025-05-22
+Like specialization: %dental%
+No specialized team member found or all are unavailable
+Looking for any available team member
+Fallback team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Fallback assignment date: 2025-05-22 09:00:00
+Fallback date for unavailability check: 2025-05-22
+Found available fallback team member with ID: 5
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-22
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 48
+Creating team assignment for team member ID: 5
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-22 09:00:00, Reservation ID: 48
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":48,"team_assigned":true}
+--- End of request ---
+
+--- New Submission: 2025-05-22 10:20:37 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => sad
+    [lname] => saddd
+    [email] => nigatron@hotmail.com
+    [phone] => 0912-345-6788
+    [pet_group] => Amphibians
+    [pet_type] => Axolotl
+    [pet_name] => niggatron
+    [pet_breed] => Aspin
+    [service] => Vet Dermatology
+    [appointment_date] => 2025-05-22
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => 
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: sad
+lname: saddd
+email: nigatron@hotmail.com
+phone: 0912-345-6788
+pet_group: Amphibians
+pet_type: Axolotl
+pet_name: niggatron
+pet_breed: Aspin
+service: Vet Dermatology
+date: 2025-05-22
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: general
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-22 09:00:00
+Date for unavailability check: 2025-05-22
+Like specialization: %general%
+Found available team member with ID: 8
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-22
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 49
+Creating team assignment for team member ID: 8
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-22 09:00:00, Reservation ID: 49
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":49,"team_assigned":true}
+--- End of request ---
+
+--- New Submission: 2025-05-22 10:25:22 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => asd
+    [lname] => asd
+    [email] => a.ledesma@gmail.com.ph
+    [phone] => 0967-730-6725
+    [pet_group] => Mammals
+    [pet_type] => Dog
+    [pet_name] => Coco
+    [pet_breed] => Husky
+    [service] => General Health Check-ups
+    [appointment_date] => 2025-05-22
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => 
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: asd
+lname: asd
+email: a.ledesma@gmail.com.ph
+phone: 0967-730-6725
+pet_group: Mammals
+pet_type: Dog
+pet_name: Coco
+pet_breed: Husky
+service: General Health Check-ups
+date: 2025-05-22
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: general
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-22 09:00:00
+Date for unavailability check: 2025-05-22
+Like specialization: %general%
+No specialized team member found or all are unavailable
+Looking for any available team member
+Fallback team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Fallback assignment date: 2025-05-22 09:00:00
+Fallback date for unavailability check: 2025-05-22
+Found available fallback team member with ID: 9
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-22
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 50
+Creating team assignment for team member ID: 9
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-22 09:00:00, Reservation ID: 50
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":50,"team_assigned":true}
+--- End of request ---
+
+--- New Submission: 2025-05-22 10:26:18 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => ayy
+    [lname] => ayy
+    [email] => ayy@askdbajbs.com
+    [phone] => 0967-730-6725
+    [pet_group] => Mammals
+    [pet_type] => Dog
+    [pet_name] => Coco
+    [pet_breed] => Husky
+    [service] => Vaccinations
+    [appointment_date] => 2025-05-22
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => 
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: ayy
+lname: ayy
+email: ayy@askdbajbs.com
+phone: 0967-730-6725
+pet_group: Mammals
+pet_type: Dog
+pet_name: Coco
+pet_breed: Husky
+service: Vaccinations
+date: 2025-05-22
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: vaccination
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-22 09:00:00
+Date for unavailability check: 2025-05-22
+Like specialization: %vaccination%
+No specialized team member found or all are unavailable
+Looking for any available team member
+Fallback team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Fallback assignment date: 2025-05-22 09:00:00
+Fallback date for unavailability check: 2025-05-22
+Found available fallback team member with ID: 12
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-22
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 51
+Creating team assignment for team member ID: 12
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-22 09:00:00, Reservation ID: 51
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":51,"team_assigned":true}
+--- End of request ---
+
+--- New Submission: 2025-05-22 10:29:50 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => say
+    [lname] => say
+    [email] => a.ledesma@gmail.com.ph
+    [phone] => 0967-730-6732
+    [pet_group] => Mammals
+    [pet_type] => Ferrets
+    [pet_name] => Coco
+    [pet_breed] => none
+    [service] => Grooming
+    [appointment_date] => 2025-05-22
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => 
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: say
+lname: say
+email: a.ledesma@gmail.com.ph
+phone: 0967-730-6732
+pet_group: Mammals
+pet_type: Ferrets
+pet_name: Coco
+pet_breed: none
+service: Grooming
+date: 2025-05-22
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: grooming
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-22 09:00:00
+Date for unavailability check: 2025-05-22
+Like specialization: %grooming%
+No specialized team member found or all are unavailable
+Looking for any available team member
+Fallback team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Fallback assignment date: 2025-05-22 09:00:00
+Fallback date for unavailability check: 2025-05-22
+No available fallback team member found
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-22
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query without team_member_id
+Query without team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters without team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 52
+No team member to assign
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":52,"team_assigned":false}
+--- End of request ---
+
+--- New Submission: 2025-05-22 10:57:28 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => Zenaida
+    [lname] => Martinez
+    [email] => a.ledesma@gmail.com.ph
+    [phone] => 0967-730-6732
+    [pet_group] => Mammals
+    [pet_type] => Dog
+    [pet_name] => Coco
+    [pet_breed] => none
+    [service] => Grooming
+    [appointment_date] => 2025-05-23
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => 
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: Zenaida
+lname: Martinez
+email: a.ledesma@gmail.com.ph
+phone: 0967-730-6732
+pet_group: Mammals
+pet_type: Dog
+pet_name: Coco
+pet_breed: none
+service: Grooming
+date: 2025-05-23
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: grooming
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-23 09:00:00
+Date for unavailability check: 2025-05-23
+Like specialization: %grooming%
+Found available team member with ID: 9
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-23
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 53
+Creating team assignment for team member ID: 9
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-23 09:00:00, Reservation ID: 53
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":53,"team_assigned":true}
+--- End of request ---
+
+--- New Submission: 2025-05-22 10:58:51 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => Zenaida
+    [lname] => Martinez
+    [email] => jovelyn.adante@csucc.edu.ph
+    [phone] => 0967-730-6732
+    [pet_group] => Mammals
+    [pet_type] => Dog
+    [pet_name] => Coco
+    [pet_breed] => none
+    [service] => Grooming
+    [appointment_date] => 2025-05-23
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => 
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: Zenaida
+lname: Martinez
+email: jovelyn.adante@csucc.edu.ph
+phone: 0967-730-6732
+pet_group: Mammals
+pet_type: Dog
+pet_name: Coco
+pet_breed: none
+service: Grooming
+date: 2025-05-23
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: grooming
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-23 09:00:00
+Date for unavailability check: 2025-05-23
+Like specialization: %grooming%
+No specialized team member found or all are unavailable
+Looking for any available team member
+Fallback team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Fallback assignment date: 2025-05-23 09:00:00
+Fallback date for unavailability check: 2025-05-23
+Found available fallback team member with ID: 8
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-23
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 54
+Creating team assignment for team member ID: 8
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-23 09:00:00, Reservation ID: 54
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":54,"team_assigned":true}
+--- End of request ---
+
+--- New Submission: 2025-05-22 10:59:50 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => Zenaida
+    [lname] => Martinez
+    [email] => jovelyn.adante@csucc.edu.ph
+    [phone] => 0967-730-6725
+    [pet_group] => Mammals
+    [pet_type] => Dog
+    [pet_name] => Coco
+    [pet_breed] => Husky
+    [service] => Grooming
+    [appointment_date] => 2025-05-23
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => 
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: Zenaida
+lname: Martinez
+email: jovelyn.adante@csucc.edu.ph
+phone: 0967-730-6725
+pet_group: Mammals
+pet_type: Dog
+pet_name: Coco
+pet_breed: Husky
+service: Grooming
+date: 2025-05-23
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: grooming
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-23 09:00:00
+Date for unavailability check: 2025-05-23
+Like specialization: %grooming%
+No specialized team member found or all are unavailable
+Looking for any available team member
+Fallback team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Fallback assignment date: 2025-05-23 09:00:00
+Fallback date for unavailability check: 2025-05-23
+Found available fallback team member with ID: 10
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-23
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 55
+Creating team assignment for team member ID: 10
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-23 09:00:00, Reservation ID: 55
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":55,"team_assigned":true}
+--- End of request ---
+
+--- New Submission: 2025-05-22 11:01:23 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => jay
+    [lname] => Martinez
+    [email] => jovelyn.adante@csucc.edu.ph
+    [phone] => 0967-730-6732
+    [pet_group] => Mammals
+    [pet_type] => Dog
+    [pet_name] => Coco
+    [pet_breed] => none
+    [service] => Grooming
+    [appointment_date] => 2025-05-23
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => 
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: jay
+lname: Martinez
+email: jovelyn.adante@csucc.edu.ph
+phone: 0967-730-6732
+pet_group: Mammals
+pet_type: Dog
+pet_name: Coco
+pet_breed: none
+service: Grooming
+date: 2025-05-23
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: grooming
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-23 09:00:00
+Date for unavailability check: 2025-05-23
+Like specialization: %grooming%
+No specialized team member found or all are unavailable
+Looking for any available team member
+Fallback team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Fallback assignment date: 2025-05-23 09:00:00
+Fallback date for unavailability check: 2025-05-23
+Found available fallback team member with ID: 11
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-23
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 56
+Creating team assignment for team member ID: 11
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-23 09:00:00, Reservation ID: 56
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":56,"team_assigned":true}
+--- End of request ---
+
+--- New Submission: 2025-05-22 11:02:14 ---
+Database connection: Success
+POST data: Array
+(
+    [fname] => Zenaida
+    [lname] => Martinez
+    [email] => jovelyn.adante@csucc.edu.ph
+    [phone] => 0967-730-6725
+    [pet_group] => Mammals
+    [pet_type] => Dog
+    [pet_name] => Coco
+    [pet_breed] => Husky
+    [service] => Vaccinations
+    [appointment_date] => 2025-05-23
+    [appointment_time] => morning
+    [specific_time] => 
+    [requests] => 
+    [save] => true
+)
+
+Starting to process form data
+Sanitized inputs:
+fname: Zenaida
+lname: Martinez
+email: jovelyn.adante@csucc.edu.ph
+phone: 0967-730-6725
+pet_group: Mammals
+pet_type: Dog
+pet_name: Coco
+pet_breed: Husky
+service: Vaccinations
+date: 2025-05-23
+Time option: morning
+Setting morning time: 09:00:00
+Final time value: 09:00:00
+Looking for team member with specialization: vaccination
+Team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.specialization LIKE ?
+              AND tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Assignment date: 2025-05-23 09:00:00
+Date for unavailability check: 2025-05-23
+Like specialization: %vaccination%
+No specialized team member found or all are unavailable
+Looking for any available team member
+Fallback team member query: SELECT tm.id FROM team_members tm
+              LEFT JOIN team_assignments ta ON tm.id = ta.team_member_id
+              AND ta.assignment_date = ?
+              AND ta.status != 'cancelled'
+              LEFT JOIN team_unavailability tu ON tm.id = tu.team_member_id
+              AND tu.unavailable_date = ?
+              WHERE tm.status = 'active'
+              AND ta.id IS NULL
+              AND tu.id IS NULL
+              LIMIT 1
+Fallback assignment date: 2025-05-23 09:00:00
+Fallback date for unavailability check: 2025-05-23
+Found available fallback team member with ID: 12
+Validating required fields
+All required fields are present
+Email format is valid
+Checking if date is unavailable: 2025-05-23
+Date is available
+Setting reservation status to: Pending
+Preparing to insert reservation
+Using query with team_member_id
+Query with team member: INSERT INTO `reservations`
+                     (`fname`, `lname`, `email`, `phone`, `pet_group`, `pet_type`,
+                      `pet_name`, `pet_breed`, `service`, `appointment_date`,
+                      `appointment_time`, `requests`, `status`, `team_member_id`)
+                     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Bound parameters with team member
+Executing statement
+Statement executed successfully
+Reservation successful with ID: 57
+Creating team assignment for team member ID: 12
+Team assignment query: INSERT INTO team_assignments
+                                (team_member_id, reservation_id, assignment_date, status)
+                                VALUES (?, ?, ?, 'assigned')
+Assignment date: 2025-05-23 09:00:00, Reservation ID: 57
+Team assignment created successfully
+Reservation process completed
+Final JSON response: {"success":true,"message":"Appointment booked successfully!","id":57,"team_assigned":true}
+--- End of request ---
+

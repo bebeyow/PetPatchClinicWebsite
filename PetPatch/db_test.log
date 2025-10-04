@@ -1,0 +1,54 @@
+--- Database Test: 2025-05-22 09:42:37 ---
+Database connection: Success
+The 'reservations' table exists.
+Column: id - Type: int(11)
+Column: fname - Type: varchar(100)
+Column: lname - Type: varchar(100)
+Column: email - Type: varchar(100)
+Column: phone - Type: varchar(20)
+Column: pet_group - Type: varchar(50)
+Column: pet_type - Type: varchar(50)
+Column: pet_name - Type: varchar(100)
+Column: pet_breed - Type: varchar(255)
+Column: service - Type: varchar(100)
+Column: appointment_date - Type: date
+Column: appointment_time - Type: time
+Column: requests - Type: text
+Column: status - Type: varchar(20)
+The 'team_members' table exists.
+Number of team members: 6
+The 'team_assignments' table exists.
+Assignment Column: id - Type: int(11)
+Assignment Column: reservation_id - Type: int(11)
+Assignment Column: team_member_id - Type: int(11)
+Assignment Column: assignment_date - Type: datetime
+Assignment Column: status - Type: enum('assigned','completed','cancelled')
+--- End of Database Test ---
+
+--- Database Test: 2025-05-22 09:42:46 ---
+Database connection: Success
+The 'reservations' table exists.
+Column: id - Type: int(11)
+Column: fname - Type: varchar(100)
+Column: lname - Type: varchar(100)
+Column: email - Type: varchar(100)
+Column: phone - Type: varchar(20)
+Column: pet_group - Type: varchar(50)
+Column: pet_type - Type: varchar(50)
+Column: pet_name - Type: varchar(100)
+Column: pet_breed - Type: varchar(255)
+Column: service - Type: varchar(100)
+Column: appointment_date - Type: date
+Column: appointment_time - Type: time
+Column: requests - Type: text
+Column: status - Type: varchar(20)
+The 'team_members' table exists.
+Number of team members: 6
+The 'team_assignments' table exists.
+Assignment Column: id - Type: int(11)
+Assignment Column: reservation_id - Type: int(11)
+Assignment Column: team_member_id - Type: int(11)
+Assignment Column: assignment_date - Type: datetime
+Assignment Column: status - Type: enum('assigned','completed','cancelled')
+--- End of Database Test ---
+

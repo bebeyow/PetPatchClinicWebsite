@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation</title>
+    <link rel="stylesheet" href="url_for('static', filename='css/reservation.css')">
+</head>
+<body>
+    <nav class="reservation">
+        <div class="holder">
+                <header>
+                    <div class="header">
+                        <div class="logo">
+                            <img src="{{url_for('static', filename='css/logo.png')}}" alt="logo">
+                        </div>
+                        <ul class="buttonss">
+                            <li><a href="index.html" class="button">HOME</a></li>
+                            <li><a href="about.html" class="button">ABOUT US</a></li>
+                        </ul>
+                    </div>
+                </header>
+        </div>
+    </nav>
+<div class="main">
+    <div class="form">
+        <h1>Reservation Form</h1><br>
+    </div>
+    <form>
+    <div class="detail">
+        <div id="details1" class="details-box">
+            <h2>Clients Details:</h2><br>
+            <label for="">Name: </label>
+            <input type="text" placeholder="Firstname" id="input">
+            <input type="text" placeholder="Lastname" id="input"><br>
+            <label for="">Email:</label>
+            <input type="email" placeholder="Email" id="input"><br>
+            <label for="">Contact Number:</label>
+            <input type="tel" placeholder="1234-56-7890" id="input"><br>
+            <label for="petGroup">Pet Group:</label>
+            <select id="petGroup">
+                <option value="">Select Pet Type:</option>
+                <option value="Mammals">Mammals</option>
+                <option value="Birds">Birds</option>
+                <option value="Reptiles">Reptiles</option>
+                <option value="Amphibians">Amphibians</option>
+            </select><br>
+            <label for="">Pet Name:</label>
+            <input type="text" placeholder="Ex. Brownie" id="input"><br>
+            <div id="typeContainer" class="hidden">
+                <label for="petType">Pet Type:</label>
+                <select id="petType"></select>
+            </div>
+        </div><br>
+        <div id="details2" class="details-box">
+            <h3>Appointment Details:</h3><br>
+            <label for="">Type of Service:</label>
+            <select name="service" id="pet">
+                <option value="op1">Select Type of Service:</option>
+                <option value="op2">Check-up</option>
+                <option value="op3">Vaccinations</option>
+                <option value="op4">Preventive Care</option>
+                <option value="op5">Dental Care</option>
+                <option value="op6">Grooming</option>
+            </select><br>
+            <label for="">Date:</label>
+            <input type="date" id="datePicker"><br>
+            <button type="button" id="checkAvailability">Check Availability</button>
+            <p id="result"></p><br>
+            <div id="timeSelection" class="secret">
+                <label for="">Available Time:</label>
+                <select id="availableTime"></select><br>
+                <button type="button" id="confirmation">Confirm Apointment</button>
+            </div>
+        </div>
+    </div>
+    </form>
+</div>
+<script src="{{url_for('static', filename='javaScript/script.js')}}"></script>
+</body>
+</html>

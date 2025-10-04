@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    background: url(bebe3.png) repeat;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.reservation {
+    background-color: brown;
+    width: 100%;
+    height: 150px;
+    margin-top: -42px;
+}
+
+/*header {
+    background-color: brown;
+    width: 100%;
+    text-align: center;
+    padding: 1rem 0;
+    box-sizing: border-box;
+}*/
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+    width: 100%;
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+    padding: 10px;
+}
+
+.buttonss {
+    display: flex;
+    list-style: none;
+    margin-left: auto;
+}
+
+.buttonss li {
+    padding: 20px;
+    text-align: right;
+}
+
+.button {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 8px 12px;
+}
+
+.button:hover {
+    background-color: coral;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+}
+
+.form {
+    font-size: larger;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/*form {
+    gap: 5px;
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}*/
+
+.detail {
+    display: flex;
+    flex-direction: space-between;
+    width: 90%;
+    gap: 20px;
+    max-width: 1200px;
+    margin-top: 20px;
+}
+
+.details-box {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    width: 48%;
+}
+
+.details-box h2{
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.details-box h3 {
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+}
+
+label {
+    text-align: left;
+}
+
+.secret {
+    display: none;
+}
